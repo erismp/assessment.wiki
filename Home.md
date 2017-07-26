@@ -33,4 +33,5 @@ return n * n;
 <tr>
 <table>
 
-[result]{https://github.com/erismp/assessment/wiki/result}
+### 診断結果
+[診断結果一覧はこちら](result)
