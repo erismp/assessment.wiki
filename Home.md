@@ -22,3 +22,9 @@ Chrome でしか動作しません。
 |----|----|
 |このすば|レクリ|
 |リゼロ|new game|
+
+<table><table>
+<tr>
+<th>果物</th>
+<tr>
+<table>
