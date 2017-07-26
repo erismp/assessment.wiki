@@ -17,3 +17,8 @@ Chrome でしか動作しません。
 [ニコニコ動画](http:www.nicovideo.jp)
 
 ![](http://tsundora.com/image/2017/07/love_live_sunshine_919-113x150.jpg)
+
+|ニコニコ|youtube|
+|----|----|
+|このすば|レクリ|
+|リゼロ|new game|
