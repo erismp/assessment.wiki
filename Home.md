@@ -32,3 +32,5 @@ return n * n;
 <th>果物</th>
 <tr>
 <table>
+
+[result]{https://github.com/erismp/assessment/wiki/result}
