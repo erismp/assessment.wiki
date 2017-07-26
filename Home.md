@@ -14,4 +14,4 @@ Chrome でしか動作しません。
 
 1. 1晩
 2.　晩
-[ニコニコ動画](www.nicovideo.jp)
+[ニコニコ動画](http:www.nicovideo.jp)
