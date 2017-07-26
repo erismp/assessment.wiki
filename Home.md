@@ -15,3 +15,5 @@ Chrome でしか動作しません。
 1. 1晩
 2.　晩
 [ニコニコ動画](http:www.nicovideo.jp)
+
+![](http://tsundora.com/image/2017/07/love_live_sunshine_919-113x150.jpg)
