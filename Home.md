@@ -23,6 +23,10 @@ Chrome でしか動作しません。
 |このすば|レクリ|
 |リゼロ|new game|
 
+function square(n){
+return n * n;
+}
+
 <table><table>
 <tr>
 <th>果物</th>
